@@ -780,7 +780,6 @@ a:hover { opacity: 0.85; }
   }
 
   .nav-links {
-    /* Panel desplegable */
     position: fixed;
     top: var(--nav-height);
     left: 0;
@@ -791,7 +790,6 @@ a:hover { opacity: 0.85; }
     background-color: var(--color-surface);
     border-bottom: 1px solid var(--color-border);
     padding: var(--space-4) var(--space-6);
-    /* Oculto por defecto */
     transform: translateY(-100%);
     opacity: 0;
     pointer-events: none;
@@ -830,6 +828,12 @@ a:hover { opacity: 0.85; }
   /* Contacto */
   .contact-link {
     max-width: 100%;
+    overflow: hidden;
+  }
+
+  .contact-handle {
+    font-size: 13px;
+    word-break: break-word;
   }
 
   /* Footer */
