@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio personal — Desarrollador de software especializado en Python, Flask y desarrollo web." />
+  <title>Portfolio</title>
+
+  <!-- Tipografías: JetBrains Mono (display/hero) + Inter (cuerpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="icon" type="image/png" href="static/asset_icon.png" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- ============================================================
+    HEADER / NAV
+    Menú fijo con blur al hacer scroll (gestionado por JS mínimo)
+============================================================ -->
+<header class="site-header" id="site-header">
+    <nav class="nav-container" aria-label="Navegación principal">
+    <!-- Logotipo / nombre abreviado -->
+    <a href="#inicio" class="nav-brand" aria-label="Ir al inicio">
+        <span class="nav-brand-prefix">~/</span>dev
+    </a>
+
+    <!-- Links de navegación -->
+    <ul class="nav-links" role="list" id="nav-links">
+        <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
+        <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+    </ul>
+
+    <!-- Botón hamburguesa (solo mobile) -->
+    <button
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="nav-links"
+    >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        </button>
+    </nav>
+    </header>
+
+    <main>
+
+    <!-- ============================================================
+        SECCIÓN HERO / INICIO
+        Prompt de terminal con cursor parpadeante como firma visual
+    ============================================================ -->
+    <section class="section hero-section" id="inicio" aria-label="Presentación">
+      <div class="hero-content">
+
+        <!-- Prompt de terminal — firma única del diseño -->
+        <div class="terminal-prompt" aria-hidden="true">
+            <span class="prompt-user">dev</span><span class="prompt-at">@</span><span class="prompt-host">portfolio</span><span class="prompt-separator">:</span><span class="prompt-path">~</span><span class="prompt-dollar"> $</span>
+        </div>
+
+        <!-- Nombre principal -->
+        <h1 class="hero-name">
+        Alexander Guimarey<span class="cursor" aria-hidden="true">_</span>
+        </h1>
+
+        <!-- Rol / tagline -->
+        <p class="hero-role">Desarrollador de Software</p>
+
+        <!-- Descripción corta -->
+        <p class="hero-description">
+            Estudiante de Ingeniería de Software enfocado en desarrollo backend e integración de bases de datos en la nube. Construyo aplicaciones web prácticas con código limpio y funcional. <br><strong>Python · Flask · MySQL · Linux · Web</strong>
+        </p>
+
+        <!-- CTAs -->
+        <div class="hero-ctas">
+          <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+          <a href="#contacto" class="btn btn-ghost">Contacto</a>
+        </div>
+      </div>
+
+      <!-- Decoración de fondo (grid punteado, solo visual) -->
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============================================================
+      SECCIÓN SOBRE MÍ
+    ============================================================ -->
+    <section class="section about-section" id="sobre-mi" aria-labelledby="about-heading">
+      <div class="section-inner">
+
+        <header class="section-header">
+          <span class="section-label">01</span>
+          <h2 class="section-title" id="about-heading">Sobre mí</h2>
+        </header>
+
+        <div class="about-grid">
+
+          <!-- Texto de presentación -->
+          <div class="about-text">
+            <p>
+              Soy estudiante de desarrollo de software, enfocado en aprender a construir aplicaciones web
+              desde la lógica del backend hasta la interfaz. Actualmente dedico mi tiempo a entender cómo
+              segura mediante variables de entorno, totalmente hecha con flask, manejando sesion de administradores.
+              conectar bases de datos relacionales con servicios en la nube, buscando siempre que mis
+              primeros proyectos sean funcionales, ordenados y limpios.
+            </p>
+            <p>
+              Mi enfoque es totalmente práctico: aprendo experimentando con nuevas herramientas en cada reto, 
+              priorizo la claridad del código y diseño pensando en crear una experiencia amigable 
+              para el usuario final.
+            </p>
+          </div>
+
+          <!-- Stack de habilidades -->
+          <div class="about-skills" aria-label="Habilidades técnicas">
+            <h3 class="skills-heading">Stack técnico</h3>
+
+            <div class="skills-group">
+              <h4 class="skills-group-label">Backend</h4>
+              <ul class="skills-list" role="list">
+                <li class="skill-item">Python</li>
+                <li class="skill-item">Flask</li>
+                <li class="skill-item">MySQL</li>
+              </ul>
+            </div>
+
+            <div class="skills-group">
+              <h4 class="skills-group-label">Frontend</h4>
+              <ul class="skills-list" role="list">
+                <li class="skill-item">HTML5</li>
+                <li class="skill-item">CSS3</li>
+                <li class="skill-item">JavaScript</li>
+              </ul>
+            </div>
+
+            <div class="skills-group">
+              <h4 class="skills-group-label">DevOps / Cloud</h4>
+              <ul class="skills-list" role="list">
+                <li class="skill-item">Render</li>
+                <li class="skill-item">Aiven (MySQL Cloud)</li>
+                <li class="skill-item">Variables de entorno</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECCIÓN PROYECTOS
+    ============================================================ -->
+    <section class="section projects-section" id="proyectos" aria-labelledby="projects-heading">
+      <div class="section-inner">
+
+        <header class="section-header">
+          <span class="section-label">02</span>
+          <h2 class="section-title" id="projects-heading">Proyectos</h2>
+        </header>
+
+        <!-- Grid de tarjetas -->
+        <div class="projects-grid">
+
+          <!-- ——— Tarjeta 1: Client-Data-Service ——— -->
+          <article class="project-card" aria-labelledby="project-1-title">
+
+            <header class="card-header">
+              <div class="card-title-row">
+                <span class="card-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                    <path d="M3 5v4c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/>
+                    <path d="M3 9v4c0 1.66 4.03 3 9 3s9-1.34 9-3V9"/>
+                    <path d="M3 13v4c0 1.66 4.03 3 9 3s9-1.34 9-3v-4"/>
+                  </svg>
+                </span>
+                <h3 class="card-title" id="project-1-title">Client-Data-Service</h3>
+              </div>
+              <span class="project-status status-deployed" aria-label="Estado: Desplegado en Render">
+                <span class="status-dot" aria-hidden="true"></span>
+                Desplegado en Render
+              </span>
+            </header>
+
+            <p class="card-description">
+              Mi primera aplicación web para la gestión de datos de clientes. Integra servicios en la nube
+              con bases de datos relacionales, ofreciendo un CRUD completo con conexión
+              segura mediante variables de entorno, totalmente hecha con flask, manejando sesion de administradores.
+            </p>
+
+            <ul class="card-features" role="list">
+              <li>Sistema CRUD completo</li>
+              <li>Conexión segura con MySQL en Aiven</li>
+              <li>Adaptacion Responsive</li>
+            </ul>
+
+            <div class="card-badges" aria-label="Tecnologías usadas">
+              <span class="badge">Python</span>
+              <span class="badge">Flask</span>
+              <span class="badge">MySQL</span>
+              <span class="badge">Aiven</span>
+              <span class="badge">Render</span>
+              <span class="badge">HTML5</span>
+              <span class="badge">CSS3</span>
+            </div>
+
+            <footer class="card-footer">
+              <a
+                href="https://github.com/DESTER901/Client-Data-Service"
+                class="card-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver repositorio de Client-Data-Service en GitHub"
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+                Repositorio
+              </a>
+            </footer>
+          </article>
+
+
+        
+            <!-- ——— Tarjeta 2: Nexo Notes ——— -->
+            <article class="project-card" aria-labelledby="project-2-title">
+
+            <header class="card-header">
+              <div class="card-title-row">
+                <span class="card-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="16" y1="13" x2="8" y2="13"/>
+                    <line x1="16" y1="17" x2="8" y2="17"/>
+                    <polyline points="10 9 9 9 8 9"/>
+                  </svg>
+                </span>
+                <h3 class="card-title" id="project-2-title">Nexo Notes</h3>
+              </div>
+              <span class="project-status status-local" aria-label="Estado: En desarrollo local">
+                <span class="status-dot" aria-hidden="true"></span>
+                Concluido en localhost
+              </span>
+            </header>
+
+            <p class="card-description">
+              Aplicación web para la gestión de notas personales enfocada en seguridad
+              y simplicidad. Organiza tareas a través de una interfaz privada protegida
+              por autenticación con hashing de contraseñas.
+            </p>
+
+            <ul class="card-features" role="list">
+              <li>Autenticación segura (registro / login)</li>
+              <li>CRUD completo de notas</li>
+              <li>Persistencia relacional con MySQL</li>
+            </ul>
+
+            <div class="card-badges" aria-label="Tecnologías usadas">
+              <span class="badge">Python</span>
+              <span class="badge">Flask</span>
+              <span class="badge">MySQL</span>
+              <span class="badge">HTML5</span>
+              <span class="badge">CSS3</span>
+              <span class="badge">JavaScript</span>
+            </div>
+
+            <footer class="card-footer">
+              <a
+                href="https://github.com/DESTER901/Nexo-Notes"
+                class="card-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver repositorio de Nexo Notes en GitHub"
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+                Repositorio
+              </a>
+            </footer>
+          </article>
+
+
+            <!-- ——— Tarjeta 3: AG-TREE ——— -->
+            <article class="project-card" aria-labelledby="project-2-title">
+            <header class="card-header">
+              <div class="card-title-row">
+                <span class="card-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="16" y1="13" x2="8" y2="13"/>
+                    <line x1="16" y1="17" x2="8" y2="17"/>
+                    <polyline points="10 9 9 9 8 9"/>
+                  </svg>
+                </span>
+                <h3 class="card-title" id="project-2-title">AG-TREE</h3>
+              </div>
+              <span class="project-status status-deployed" aria-label="Estado: Concluido, desplegado en GitHub pages">
+                <span class="status-dot" aria-hidden="true"></span>
+                Concluido, desplegado en GitHub pages
+              </span>
+            </header>
+
+            <p class="card-description">
+              Plataforma personalizada de árbol de enlaces enfocada en la centralización de marca personal
+              y accesibilidad. Reúne redes sociales, portafolios y proyectos en una interfaz única, optimizada
+              y de carga rápida, diseñada con un estilo minimalista y un tema oscuro personalizado.
+            </p>
+
+            <ul class="card-features" role="list">
+              <li>Centralización estratégica de perfiles y portafolios profesionales</li>
+              <li>Diseño completamente responsivo y adaptado a dispositivos móviles</li>
+              <li>Interfaz optimizada con transiciones fluidas y enfoque minimalista</li>
+            </ul>
+
+            <div class="card-badges" aria-label="Tecnologías usadas">
+              <span class="badge">HTML5</span>
+              <span class="badge">CSS3</span>
+            </div>
+
+            <footer class="card-footer">
+              <a
+                href="https://github.com/DESTER901/AG-TREE"
+                class="card-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver repositorio de Nexo Notes en GitHub"
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+                Repositorio
+              </a>
+            </footer>
+          </article>
+
+          <!-- ——— Tarjeta 4: Pulso Animal ——— -->
+
+        <article class="project-card" aria-labelledby="project-2-title">
+            <header class="card-header">
+              <div class="card-title-row">
+                <span class="card-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="16" y1="13" x2="8" y2="13"/>
+                    <line x1="16" y1="17" x2="8" y2="17"/>
+                    <polyline points="10 9 9 9 8 9"/>
+                  </svg>
+                </span>
+                <h3 class="card-title" id="project-2-title">Pulso animal</h3>
+              </div>
+              <span class="project-status status-local  " aria-label="Estado: En desarrollo local">
+                <span class="status-dot" aria-hidden="true"></span>
+                En desarrollo
+              </span>
+            </header>
+
+            <p class="card-description">
+              Plataforma web de divulgación dedicada al bienestar y cuidado animal, enfocada en la difusión de artículos veterinarios educativos
+              Cuenta con un sistema dinámico que organiza contenido de salud, nutrición y primeros auxilios mediante una interfaz limpia,
+              facilitando una lectura fluida y una navegación intuitiva
+            </p>
+
+            <ul class="card-features" role="list">
+              <li>Gestión y visualización estructurada de artículos informativos</li>
+              <li>Panel de administración para la publicación y autoría de posts</li>
+              <li>Vista individual optimizada para la lectura detallada de cada tema</li>
+            </ul>
+
+            <div class="card-badges" aria-label="Tecnologías usadas">
+              <span class="badge">Python</span>
+              <span class="badge">Flask</span>
+              <span class="badge">MySQL</span>
+              <span class="badge">HTML5</span>
+              <span class="badge">CSS3</span>
+              <span class="badge">JavaScript</span>
+            </div>
+
+            <footer class="card-footer">
+              <a
+                href="https://github.com/DESTER901/Pulso-Animal"
+                class="card-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver repositorio de Nexo Notes en GitHub"
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+                Repositorio
+              </a>
+            </footer>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+        SECCIÓN CONTACTO
+    ============================================================ -->
+    <section class="section contact-section" id="contacto" aria-labelledby="contact-heading">
+      <div class="section-inner">
+
+        <header class="section-header">
+          <span class="section-label">03</span>
+          <h2 class="section-title" id="contact-heading">Contacto</h2>
+        </header>
+
+        <p class="contact-intro">
+          ¿Tienes un proyecto en mente o quieres hablar sobre código?<br />
+          Puedes encontrarme en:
+        </p>
+
+        <ul class="contact-links" role="list">
+
+          <li>
+            <a href="https://github.com/DESTER901" class="contact-link"
+              target="_blank" rel="noopener noreferrer" aria-label="Ver perfil de GitHub">
+              <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+              </svg>
+              <span class="contact-label">GitHub</span>
+              <span class="contact-handle">DESTER901</span>
+            </a>
+          </li>
+
+          <li>
+            <a href= "https://linkedin.com/in/alexander-guimarey-a1505641a" class="contact-link"
+              target="_blank" rel="noopener noreferrer" aria-label="Ver perfil de LinkedIn">
+              <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-handle">Alexander Guimarey</span>
+            </a>
+          </li>
+
+          <li>
+            <a href="mailto:alexanderguimarey0@gmail.com" class="contact-link" aria-label="Enviar correo electrónico">
+              <svg class="contact-icon" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7"/>
+              </svg>
+              <span class="contact-label">Gmail</span>
+              <span class="contact-handle">alexanderguimarey0@gmail.com</span>
+            </a>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <p>
+      <span class="footer-prompt" aria-hidden="true">~/dev $ </span>
+    </p>
+    <p class="footer-year">
+      <span aria-hidden="true">// </span>
+      <span id="current-year"></span> — Todos los derechos reservados
+    </p>
+  </footer>
+
+  <script src="main.js" defer></script>
+
+</body>
+</html>
